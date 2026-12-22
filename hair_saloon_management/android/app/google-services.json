@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "88016517920",
+    "project_id": "glamour-studio-31d57",
+    "storage_bucket": "glamour-studio-31d57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88016517920:android:d2f20d966bfb1dd4ad3545",
+        "android_client_info": {
+          "package_name": "com.example.hair_saloon_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnDTG0C_ORJ2zOHb3_h48EYbuepo8dOJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
